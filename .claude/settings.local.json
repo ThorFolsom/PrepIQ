@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version; npm --version; \\(Get-Command node\\).Source)",
+      "PowerShell(Get-ChildItem -Recurse \"C:\\\\Users\\\\thors\\\\Desktop\\\\AI APP\" | Where-Object { -not $_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(gh --version)"
+    ]
+  }
+}
